@@ -1,8 +1,0 @@
-﻿  main.cpp
-D:\Нетология\5_алгоритмы\lesson_1_1\lesson_5_2\main.cpp(16,22): warning C4244: =: преобразование "__int64" в "int", возможна потеря данных
-  Создание кода
-  1 of 24 functions ( 4.2%) were compiled, the rest were copied from previous compilation.
-    0 functions were new in current compilation
-    3 functions had inline decision re-evaluated but remain unchanged
-  Создание кода завершено
-  lesson_5_2.vcxproj -> D:\Нетология\5_алгоритмы\lesson_1_1\lesson_5_2\x64\Release\lesson_5_2.exe
